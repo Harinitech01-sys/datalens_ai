@@ -122,6 +122,26 @@ def load_uploaded_file(filepath):
     raise ValueError("Only CSV and XLSX files are supported.")
 
 
+def normalize_column_names(columns):
+    normalized = [str(column).strip() for column in columns]
+    reserved = set(normalized)
+    used = set()
+    unique = []
+
+    for column in normalized:
+        name = column
+        suffix = 2
+
+        while name in used or (name in reserved and name != column):
+            name = f"{column} ({suffix})"
+            suffix += 1
+
+        unique.append(name)
+        used.add(name)
+
+    return unique
+
+
 def dataset_loaded():
     return df is not None and not df.empty
 
@@ -195,10 +215,7 @@ def upload():
         df = load_uploaded_file(filepath)
         filename = safe_name
 
-        df.columns = [
-            str(column).strip()
-            for column in df.columns
-        ]
+        df.columns = normalize_column_names(df.columns)
 
         return redirect(url_for("dataset"))
 

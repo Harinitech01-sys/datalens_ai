@@ -3,27 +3,27 @@
 
 :root {
 
-    --bg: #f7f8fc;
+    --bg: #f5f0ff;
 
-    --surface: rgba(255, 255, 255, 0.86);
+    --surface: rgba(255, 253, 247, 0.9);
 
-    --surface-solid: #ffffff;
+    --surface-solid: #fffdf7;
 
-    --primary: #7667e8;
+    --primary: #7653c8;
 
-    --primary-dark: #5e50c8;
+    --primary-dark: #56399e;
 
-    --primary-soft: #efedff;
+    --primary-soft: #eee7ff;
 
-    --blue-soft: #edf5ff;
+    --blue-soft: #fff5d5;
 
-    --text: #202238;
+    --text: #2b2340;
 
-    --muted: #777b92;
+    --muted: #786f89;
 
-    --border: #e9eaf2;
+    --border: #e4daf2;
 
-    --success: #38a77c;
+    --success: #7653c8;
 
     --danger: #e45f72;
 
@@ -67,13 +67,13 @@ body {
 
         radial-gradient(
             circle at 10% 0%,
-            rgba(126, 108, 238, 0.10),
+            rgba(126, 91, 205, 0.12),
             transparent 28%
         ),
 
         radial-gradient(
             circle at 90% 10%,
-            rgba(101, 174, 255, 0.10),
+            rgba(248, 220, 131, 0.2),
             transparent 25%
         ),
 
@@ -115,7 +115,7 @@ body {
     padding: 12px 20px;
 
     background:
-        rgba(255,255,255,0.82);
+        rgba(255,253,247,0.88);
 
     backdrop-filter: blur(24px);
 
@@ -187,7 +187,7 @@ body {
 
     text-decoration: none;
 
-    color: #686b81;
+    color: #6f6683;
 
     font-size: 13px;
 
@@ -323,17 +323,17 @@ main {
 
         radial-gradient(
             circle at 90% 15%,
-            rgba(137, 116, 245, 0.18),
+            rgba(137, 106, 220, 0.18),
             transparent 30%
         ),
 
         radial-gradient(
             circle at 5% 90%,
-            rgba(96, 178, 255, 0.12),
+            rgba(248, 220, 131, 0.2),
             transparent 30%
         ),
 
-        rgba(255,255,255,0.78);
+        rgba(255,253,247,0.82);
 
     border: 1px solid rgba(255,255,255,0.85);
 
@@ -358,7 +358,7 @@ main {
 
     border-radius: 50%;
 
-    background: rgba(118,103,232,0.08);
+    background: rgba(118,83,200,0.1);
 
 }
 
@@ -485,11 +485,11 @@ input[type="file"] {
 
     margin: 20px 0;
 
-    border: 1.5px dashed #cfcde8;
+    border: 1.5px dashed #c9b9e8;
 
     border-radius: 14px;
 
-    background: #fafaff;
+    background: #fbf8ff;
 
     cursor: pointer;
 
@@ -524,7 +524,7 @@ input[type="file"] {
 
     background: var(--surface);
 
-    border: 1px solid rgba(230,231,240,0.9);
+    border: 1px solid rgba(228,218,242,0.9);
 
     box-shadow: var(--shadow);
 
@@ -611,7 +611,7 @@ input[type="file"] {
 
     border-radius: 20px;
 
-    background: rgba(255,255,255,0.86);
+    background: rgba(255,253,247,0.9);
 
     border: 1px solid var(--border);
 
@@ -695,7 +695,7 @@ form {
 
 label {
 
-    color: #555970;
+    color: #55496d;
 
     font-size: 13px;
 
@@ -718,7 +718,7 @@ input[type="number"] {
 
     border: 1px solid var(--border);
 
-    background: #fbfbfe;
+    background: #fffcf2;
 
     color: var(--text);
 
@@ -739,10 +739,10 @@ input[type="text"]:focus,
 
 input[type="number"]:focus {
 
-    border-color: #aaa1f0;
+    border-color: #a78be2;
 
     box-shadow:
-        0 0 0 4px rgba(118,103,232,0.10);
+        0 0 0 4px rgba(118,83,200,0.13);
 
 }
 
@@ -762,8 +762,8 @@ button {
     background:
         linear-gradient(
             135deg,
-            #7667e8,
-            #9b7bea
+            #7653c8,
+            #9b80dc
         );
 
     color: white;
@@ -775,7 +775,7 @@ button {
     cursor: pointer;
 
     box-shadow:
-        0 8px 20px rgba(118,103,232,0.22);
+        0 8px 20px rgba(91,61,153,0.22);
 
     transition:
         transform 0.2s ease,
@@ -789,7 +789,7 @@ button:hover {
     transform: translateY(-2px);
 
     box-shadow:
-        0 12px 27px rgba(118,103,232,0.30);
+        0 12px 27px rgba(91,61,153,0.28);
 
 }
 
@@ -813,8 +813,8 @@ button:hover {
     background:
         linear-gradient(
             135deg,
-            #7667e8,
-            #9b7bea
+            #7653c8,
+            #9b80dc
         );
 
     color: white;
@@ -822,7 +822,7 @@ button:hover {
     font-weight: 700;
 
     box-shadow:
-        0 8px 22px rgba(118,103,232,0.23);
+        0 8px 22px rgba(91,61,153,0.22);
 
     transition: 0.2s ease;
 
@@ -838,9 +838,9 @@ button:hover {
 
 .secondary-btn {
 
-    background: #f0eff9;
+    background: #fff2bd;
 
-    color: #5b557e;
+    color: #4b3873;
 
     box-shadow: none;
 
@@ -849,7 +849,7 @@ button:hover {
 
 .secondary-btn:hover {
 
-    background: #e8e5fa;
+    background: #f7e7a6;
 
     box-shadow: none;
 
@@ -873,7 +873,7 @@ button:hover {
         linear-gradient(
             135deg,
             rgba(255,255,255,0.9),
-            rgba(247,248,255,0.9)
+            rgba(249,244,255,0.92)
         );
 
     border: 1px solid var(--border);
@@ -944,7 +944,7 @@ button:hover {
 
     border: 1px solid var(--border);
 
-    background: white;
+    background: #fffdf7;
 
     font-size: 13px;
 
@@ -955,9 +955,9 @@ button:hover {
 
     padding: 14px 16px;
 
-    background: #f5f4fc;
+    background: #f0e9fb;
 
-    color: #5e6074;
+    color: #574a70;
 
     font-weight: 700;
 
@@ -972,7 +972,7 @@ button:hover {
 
     padding: 13px 16px;
 
-    border-bottom: 1px solid #f0f0f5;
+    border-bottom: 1px solid #eee8f5;
 
 }
 
@@ -986,7 +986,7 @@ button:hover {
 
 .data-table tr:hover td {
 
-    background: #fafaff;
+    background: #fff8dc;
 
 }
 
@@ -1013,7 +1013,7 @@ button:hover {
 
     border-radius: 17px;
 
-    background: #fafaff;
+    background: #fbf8ff;
 
     border: 1px solid var(--border);
 
@@ -1212,8 +1212,8 @@ button:hover {
     background:
         linear-gradient(
             135deg,
-            #f0edff,
-            #edf5ff
+            #eee7ff,
+            #fff2bd
         );
 
     font-size: 24px;
@@ -1260,7 +1260,7 @@ button:hover {
 
 ::-webkit-scrollbar-thumb {
 
-    background: #d8d7e6;
+    background: #d7cbea;
 
     border-radius: 20px;
 
@@ -1269,7 +1269,7 @@ button:hover {
 
 ::-webkit-scrollbar-thumb:hover {
 
-    background: #bcb9d1;
+    background: #b6a4d5;
 
 }
 
@@ -1389,12 +1389,12 @@ button:hover {
 ========================= */
 
 .landing-page {
-    --landing-ink: #24172f;
-    --landing-muted: #756b80;
-    --landing-line: #e3dbe9;
-    --landing-green: #7652a5;
-    --landing-lime: #d7c5f4;
-    background: #f7f4fa;
+    --landing-ink: #2b2340;
+    --landing-muted: #786f89;
+    --landing-line: #e4daf2;
+    --landing-green: #7653c8;
+    --landing-lime: #f5df8b;
+    background: #f5f0ff;
 }
 
 .navbar-home {
@@ -1432,7 +1432,7 @@ button:hover {
 }
 
 .home-nav-links a {
-    color: #53645e;
+    color: #6f6683;
     font-size: 13px;
     font-weight: 600;
     text-decoration: none;
@@ -1464,9 +1464,9 @@ button:hover {
 .landing-error {
     margin: 16px 0 0;
     padding: 12px 16px;
-    border: 1px solid #e6b8ad;
-    background: #fff2ee;
-    color: #8c3829;
+    border: 1px solid #eadb9d;
+    background: #fff8dc;
+    color: #574119;
     font-size: 14px;
 }
 
@@ -1498,8 +1498,8 @@ button:hover {
     width: 7px;
     height: 7px;
     border-radius: 50%;
-    background: #9b79c3;
-    box-shadow: 0 0 0 4px rgba(118, 82, 165, 0.14);
+    background: #f0d56f;
+    box-shadow: 0 0 0 4px rgba(240, 213, 111, 0.24);
 }
 
 .landing-copy h1,
@@ -1537,9 +1537,9 @@ button:hover {
     gap: 15px;
     min-height: 90px;
     padding: 16px 18px;
-    border: 1px dashed #bdafc8;
+    border: 1px dashed #c9b9e8;
     border-radius: 4px;
-    background: rgba(255, 255, 255, 0.58);
+    background: rgba(255, 253, 247, 0.76);
     cursor: pointer;
     transition: border-color 0.2s ease, background 0.2s ease;
 }
@@ -1548,7 +1548,7 @@ button:hover {
 .dropzone.is-dragging,
 .dropzone.is-selected {
     border-color: var(--landing-green);
-    background: #fff;
+    background: #fffdf7;
 }
 
 .dropzone-icon {
@@ -1557,7 +1557,7 @@ button:hover {
     width: 40px;
     height: 40px;
     place-items: center;
-    border: 1px solid #e3d9eb;
+    border: 1px solid #e4daf2;
     border-radius: 50%;
     color: var(--landing-green);
     font-size: 22px;
@@ -1604,7 +1604,7 @@ button:hover {
 }
 
 .dropzone:focus-within {
-    outline: 3px solid rgba(33, 107, 83, 0.2);
+    outline: 3px solid rgba(118, 83, 200, 0.2);
     outline-offset: 3px;
 }
 
@@ -1626,8 +1626,8 @@ button:hover {
     padding: 0 17px;
     border: 0;
     border-radius: 4px;
-    background: var(--landing-ink);
-    color: #fff;
+    background: var(--landing-lime);
+    color: var(--landing-ink);
     font-family: inherit;
     font-size: 12px;
     font-weight: 700;
@@ -1637,7 +1637,7 @@ button:hover {
 
 .upload-footer button:hover {
     transform: translateY(-1px);
-    background: #62428f;
+    background: #edda83;
 }
 
 .upload-footer button span {
@@ -1650,7 +1650,7 @@ button:hover {
     align-items: center;
     gap: 8px;
     margin-top: 14px;
-    color: #71817b;
+    color: var(--landing-muted);
     font-size: 11px;
 }
 
@@ -1662,8 +1662,8 @@ button:hover {
 .workspace-preview {
     position: relative;
     padding: 0 0 0 1px;
-    border: 1px solid #e3dbe9;
-    background: #fff;
+    border: 1px solid #e4daf2;
+    background: #fffdf7;
     box-shadow: 0 24px 70px rgba(45, 31, 59, 0.12);
     animation: preview-enter 0.7s ease-out both;
 }
@@ -1674,14 +1674,14 @@ button:hover {
     justify-content: space-between;
     min-height: 54px;
     padding: 0 20px;
-    border-bottom: 1px solid #e9eeea;
+    border-bottom: 1px solid #eee8f5;
 }
 
 .preview-brand {
     display: flex;
     align-items: center;
     gap: 8px;
-    color: #30423b;
+    color: #403354;
     font-size: 11px;
     font-weight: 700;
 }
@@ -1694,7 +1694,7 @@ button:hover {
 }
 
 .preview-divider {
-    color: #c3cec7;
+    color: #c5b8d9;
     font-weight: 400;
 }
 
@@ -1702,7 +1702,7 @@ button:hover {
     display: flex;
     align-items: center;
     gap: 7px;
-    color: #788780;
+    color: #786f89;
     font-size: 8px;
     font-weight: 700;
     letter-spacing: 0.7px;
@@ -1728,7 +1728,7 @@ button:hover {
 
 .preview-kicker,
 .chart-heading > div > span {
-    color: #83918a;
+    color: #857b96;
     font-size: 8px;
     font-weight: 700;
     letter-spacing: 0.9px;
@@ -1736,7 +1736,7 @@ button:hover {
 
 .preview-heading h2 {
     margin-top: 5px;
-    color: #20332c;
+    color: #302744;
     font-family: "Space Grotesk", sans-serif;
     font-size: 25px;
     font-weight: 600;
@@ -1744,7 +1744,7 @@ button:hover {
 }
 
 .preview-menu {
-    color: #87958e;
+    color: #857b96;
     font-size: 13px;
     letter-spacing: 2px;
 }
@@ -1753,7 +1753,7 @@ button:hover {
     display: grid;
     grid-template-columns: 1fr 1fr;
     margin-top: 20px;
-    border: 1px solid #ebe5ef;
+    border: 1px solid #e8def2;
 }
 
 .preview-summary > div {
@@ -1763,30 +1763,30 @@ button:hover {
 }
 
 .preview-summary > div + div {
-    border-left: 1px solid #ebe5ef;
+    border-left: 1px solid #e8def2;
 }
 
 .preview-summary span {
-    color: #85928b;
+    color: #857b96;
     font-size: 8px;
     font-weight: 700;
     letter-spacing: 0.8px;
 }
 
 .preview-summary strong {
-    color: #31443c;
+    color: #46385e;
     font-size: 11px;
 }
 
 .preview-summary small {
-    color: #89968f;
+    color: #857b96;
     font-size: 9px;
 }
 
 .preview-chart {
     margin-top: 17px;
     padding: 16px 15px 9px;
-    border: 1px solid #ebe5ef;
+    border: 1px solid #e8def2;
 }
 
 .chart-heading {
@@ -1802,7 +1802,7 @@ button:hover {
 }
 
 .chart-heading > div > strong {
-    color: #31443c;
+    color: #46385e;
     font-size: 11px;
 }
 
@@ -1810,7 +1810,7 @@ button:hover {
     display: flex;
     align-items: center;
     gap: 6px;
-    color: #77877f;
+    color: #786f89;
     font-size: 9px;
 }
 
@@ -1826,7 +1826,7 @@ button:hover {
     flex-direction: column;
     justify-content: space-between;
     padding: 0 0 18px;
-    color: #9ba69f;
+    color: #968ca6;
     font-size: 8px;
 }
 
@@ -1843,7 +1843,7 @@ button:hover {
     right: 0;
     left: 0;
     height: 1px;
-    background: #f0ebf4;
+    background: #eee8f5;
 }
 
 .chart-gridline:nth-child(1) { top: 0; }
@@ -1865,13 +1865,16 @@ button:hover {
     max-width: 19px;
     height: var(--bar);
     border-radius: 2px 2px 0 0;
-    background: linear-gradient(180deg, #c3a5e9, #7652a5);
+    background: linear-gradient(180deg, #b69be9, #7653c8);
     transform-origin: bottom;
     animation: bar-rise 0.8s cubic-bezier(0.2, 0.7, 0.3, 1) both;
 }
 
 .chart-bars i:nth-child(3n + 2) { animation-delay: 0.08s; }
 .chart-bars i:nth-child(3n) { animation-delay: 0.16s; }
+.chart-bars i:nth-child(3n + 2) {
+    background: linear-gradient(180deg, #f8e9a7, #e2c85b);
+}
 
 .chart-x-labels {
     position: absolute;
@@ -1880,7 +1883,7 @@ button:hover {
     left: 0;
     display: flex;
     justify-content: space-between;
-    color: #9ba69f;
+    color: #968ca6;
     font-size: 8px;
 }
 
@@ -1890,8 +1893,8 @@ button:hover {
     gap: 8px;
     margin-top: 16px;
     padding-top: 13px;
-    border-top: 1px solid #f0ebf4;
-    color: #728179;
+    border-top: 1px solid #eee8f5;
+    color: #786f89;
     font-size: 8px;
     font-weight: 700;
     letter-spacing: 0.7px;
@@ -1920,7 +1923,7 @@ button:hover {
 
 .workflow-steps article {
     padding-top: 12px;
-    border-top: 1px solid #c8bad4;
+    border-top: 1px solid #c9b9e8;
 }
 
 .step-number {
@@ -1954,7 +1957,7 @@ button:hover {
     flex-wrap: wrap;
     gap: 12px 34px;
     margin-top: 18px;
-    color: #42564d;
+    color: #51416f;
     font-family: "Space Grotesk", sans-serif;
     font-size: 14px;
     font-weight: 600;
