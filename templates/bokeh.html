@@ -3,9 +3,13 @@
 
 <head>
 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Interactive Visualization - DataLens</title>
 
     <link rel="stylesheet" href="/static/css/style.css">
+    {{ bokeh_resources | safe }}
 
 </head>
 
@@ -42,7 +46,16 @@
 
     </div>
 
+    {% if error %}
+    <div class="card error-message" role="alert">{{ error }}</div>
+    {% endif %}
 
+    {% if numerical_columns|length < 2 %}
+    <div class="card empty-state">
+        <h2>Not enough numerical columns</h2>
+        <p>Upload a dataset with at least two numerical columns to create an interactive scatter plot.</p>
+    </div>
+    {% else %}
     <div class="card">
 
         <form method="POST">
@@ -87,6 +100,7 @@
 
     </div>
 
+    {% endif %}
 
     {% if div %}
 

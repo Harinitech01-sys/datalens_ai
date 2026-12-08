@@ -15,7 +15,7 @@
 
     --primary-soft: #eee7ff;
 
-    --blue-soft: #fff5d5;
+    --butter-soft: #fff5d5;
 
     --text: #2b2340;
 
@@ -1392,8 +1392,8 @@ button:hover {
     --landing-ink: #2b2340;
     --landing-muted: #786f89;
     --landing-line: #e4daf2;
-    --landing-green: #7653c8;
-    --landing-lime: #f5df8b;
+    --landing-purple: #7653c8;
+    --landing-butter: #f5df8b;
     background: #f5f0ff;
 }
 
@@ -1422,7 +1422,7 @@ button:hover {
 }
 
 .navbar-home .logo span {
-    color: var(--landing-green);
+    color: var(--landing-purple);
 }
 
 .home-nav-links {
@@ -1440,7 +1440,7 @@ button:hover {
 }
 
 .home-nav-links a:hover {
-    color: var(--landing-green);
+    color: var(--landing-purple);
 }
 
 .home-nav-links .home-nav-cta {
@@ -1452,7 +1452,7 @@ button:hover {
 
 .home-nav-cta span {
     margin-left: 8px;
-    color: var(--landing-green);
+    color: var(--landing-purple);
 }
 
 .landing-shell {
@@ -1481,7 +1481,7 @@ button:hover {
 
 .landing-eyebrow,
 .section-kicker {
-    color: var(--landing-green);
+    color: var(--landing-purple);
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 1.2px;
@@ -1513,7 +1513,7 @@ button:hover {
 
 .landing-copy h1 em,
 .section-heading h2 em {
-    color: var(--landing-green);
+    color: var(--landing-purple);
     font-style: normal;
 }
 
@@ -1547,7 +1547,7 @@ button:hover {
 .dropzone:hover,
 .dropzone.is-dragging,
 .dropzone.is-selected {
-    border-color: var(--landing-green);
+    border-color: var(--landing-purple);
     background: #fffdf7;
 }
 
@@ -1559,7 +1559,7 @@ button:hover {
     place-items: center;
     border: 1px solid #e4daf2;
     border-radius: 50%;
-    color: var(--landing-green);
+    color: var(--landing-purple);
     font-size: 22px;
     font-weight: 400;
 }
@@ -1588,7 +1588,7 @@ button:hover {
 
 .browse-label {
     margin-left: auto;
-    color: var(--landing-green);
+    color: var(--landing-purple);
     font-size: 12px;
     font-weight: 700;
 }
@@ -1626,7 +1626,7 @@ button:hover {
     padding: 0 17px;
     border: 0;
     border-radius: 4px;
-    background: var(--landing-lime);
+    background: var(--landing-butter);
     color: var(--landing-ink);
     font-family: inherit;
     font-size: 12px;
@@ -1642,7 +1642,7 @@ button:hover {
 
 .upload-footer button span {
     margin-left: 12px;
-    color: var(--landing-lime);
+    color: var(--landing-purple);
 }
 
 .landing-assurance {
@@ -1655,7 +1655,7 @@ button:hover {
 }
 
 .landing-assurance span {
-    color: var(--landing-green);
+    color: var(--landing-purple);
     font-weight: 700;
 }
 
@@ -1689,7 +1689,7 @@ button:hover {
 .preview-mark {
     width: 11px;
     height: 11px;
-    border: 3px solid var(--landing-green);
+    border: 3px solid var(--landing-purple);
     border-radius: 3px;
 }
 
@@ -1714,6 +1714,10 @@ button:hover {
     height: 6px;
     border-radius: 50%;
     background: #8963b8;
+}
+
+.preview-live i {
+    background: #e2c85b;
 }
 
 .preview-body {
@@ -1927,7 +1931,7 @@ button:hover {
 }
 
 .step-number {
-    color: var(--landing-green);
+    color: var(--landing-purple);
     font-size: 10px;
     font-weight: 700;
 }

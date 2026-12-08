@@ -2,6 +2,7 @@ import os
 
 import pandas as pd
 from flask import Flask, render_template, request, redirect, url_for, send_file
+from bokeh.resources import CDN
 
 from modules.data_profiler import (
     get_dataset_info,
@@ -94,6 +95,7 @@ from modules.report_generator import (
 app = Flask(__name__)
 
 app.config["MAX_CONTENT_LENGTH"] = 50 * 1024 * 1024
+BOKEH_RESOURCES = CDN.render()
 
 
 UPLOAD_FOLDER = "data/uploads"
@@ -682,6 +684,13 @@ def bokeh():
         y = request.form.get("y_column")
 
         try:
+            numerical_columns = context["types"]["numerical"]
+
+            if x not in numerical_columns or y not in numerical_columns:
+                raise ValueError("Select two numerical columns to create a scatter plot.")
+
+            if x == y:
+                raise ValueError("Choose different columns for the X and Y axes.")
 
             script, div = create_bokeh_scatter(
                 df,
@@ -701,7 +710,8 @@ def bokeh():
         bokeh_div=div,
         script=script,
         div=div,
-        error=error
+        error=error,
+        bokeh_resources=BOKEH_RESOURCES
     )
 
 
