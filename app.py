@@ -112,14 +112,15 @@ df = None
 filename = None
 
 
-def load_uploaded_file(filepath):
-    extension = os.path.splitext(filepath)[1].lower()
+def load_uploaded_file(source, extension=None):
+    if extension is None:
+        extension = os.path.splitext(source)[1].lower()
 
     if extension == ".csv":
-        return pd.read_csv(filepath)
+        return pd.read_csv(source)
 
     if extension == ".xlsx":
-        return pd.read_excel(filepath)
+        return pd.read_excel(source)
 
     raise ValueError("Only CSV and XLSX files are supported.")
 
@@ -211,10 +212,13 @@ def upload():
         safe_name
     )
 
-    file.save(filepath)
-
     try:
-        df = load_uploaded_file(filepath)
+        if os.environ.get("VERCEL"):
+            df = load_uploaded_file(file.stream, extension)
+        else:
+            file.save(filepath)
+            df = load_uploaded_file(filepath)
+
         filename = safe_name
 
         df.columns = normalize_column_names(df.columns)

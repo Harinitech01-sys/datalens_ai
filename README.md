@@ -125,9 +125,13 @@ python -m unittest discover -s tests -v
 
 ## Data storage and limitations
 
-- Uploaded files are stored locally in `data/uploads/`.
+- In local development, uploaded files are stored in `data/uploads/`. On
+  Vercel, files are read directly from the upload stream because the deployed
+  application filesystem is not persistent.
 - The currently active dataset is held in application memory. Restarting the
-  app clears the active dataset; upload the file again to continue.
+  app clears it. Vercel may handle requests in different serverless instances,
+  so the active dataset is not guaranteed to persist between pages. Reliable
+  multi-page deployed analysis requires shared persistent storage.
 - The app is designed for local, single-user use. It does not provide
   per-user dataset isolation or persistent analysis sessions.
 - `app.py` starts Flask with debug mode enabled. Use this for local

@@ -1,4 +1,5 @@
 import io
+import os
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -42,6 +43,38 @@ class UploadTests(unittest.TestCase):
             ["score", "score (3)", "score (2)"],
         )
         self.assertIn(b"Dataset Overview", response.data)
+
+    def test_vercel_upload_reads_csv_and_xlsx_without_writing_files(self):
+        xlsx_content = io.BytesIO()
+        pd.DataFrame({"score": [70, 80]}).to_excel(
+            xlsx_content,
+            index=False,
+        )
+
+        uploads = [
+            ("scores.csv", io.BytesIO(b"score\n70\n80\n")),
+            ("scores.xlsx", xlsx_content),
+        ]
+
+        for name, content in uploads:
+            with self.subTest(filename=name):
+                content.seek(0)
+
+                with patch.dict(os.environ, {"VERCEL": "1"}), patch.object(
+                    app_module,
+                    "UPLOAD_FOLDER",
+                    self.upload_dir.name,
+                ):
+                    response = self.client.post(
+                        "/upload",
+                        data={"dataset": (content, name)},
+                        content_type="multipart/form-data",
+                        follow_redirects=True,
+                    )
+
+                self.assertEqual(response.status_code, 200)
+                self.assertEqual(list(app_module.df.columns), ["score"])
+                self.assertEqual(os.listdir(self.upload_dir.name), [])
 
 
 class InteractiveVisualizationTests(unittest.TestCase):
